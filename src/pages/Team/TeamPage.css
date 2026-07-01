@@ -1,0 +1,384 @@
+/* ── Variables (matching your existing project style) ── */
+.team-page {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #1a1a2e;
+  background: #f5f7fa;
+}
+
+/* ── Shared ── */
+.team-section-header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+body{
+  margin-top:72px;
+}
+.team-section-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0d1b4b;
+  margin: 0 0 0.4rem;
+}
+.team-section-sub {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.team-btn-primary {
+  background: #0d1b4b;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.team-btn-primary:hover {
+  background: #1a3070;
+  transform: translateY(-1px);
+}
+
+.team-btn-outline {
+  background: transparent;
+  color: #0d1b4b;
+  border: 1.5px solid #0d1b4b;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.team-btn-outline:hover {
+  background: #f0f3ff;
+}
+
+.team-tag {
+  background: #eef2ff;
+  color: #3b5bdb;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* ── Hero ── */
+.team-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 5%;
+  background: #f5f7fa;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-hero__breadcrumb {
+  font-size: 0.82rem;
+  color: #9ca3af;
+  margin: 0 0 1.2rem;
+}
+
+.team-hero__heading {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0d1b4b;
+  margin: 0 0 1rem;
+}
+
+.team-hero__accent {
+  color: #3b5bdb;
+}
+
+.team-hero__sub {
+  font-size: 0.97rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0 0 1.8rem;
+  max-width: 420px;
+}
+
+.team-hero__image-wrap {
+  position: relative;
+}
+
+.team-hero__image-placeholder {
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Actual image inside hero */
+.team-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
+.team-hero__badge {
+  position: absolute;
+  bottom: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.6rem 1.2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.team-hero__badge-num {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0d1b4b;
+}
+
+.team-hero__badge-label {
+  font-size: 0.78rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* ── Divisions ── */
+.team-divisions {
+  padding: 5rem 5% 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-divisions__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.team-division-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+}
+
+.team-division-card:hover {
+  box-shadow: 0 8px 32px rgba(59, 91, 219, 0.12);
+  transform: translateY(-3px);
+  border-color: #c7d2fe;
+}
+
+.team-division-card__icon {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.team-division-card__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0d1b4b;
+  margin: 0 0 0.3rem;
+}
+
+.team-division-card__desc {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0 0 1rem;
+  line-height: 1.5;
+}
+
+.team-division-card__divider {
+  height: 1px;
+  background: #f3f4f6;
+  margin: 0.75rem 0;
+}
+
+.team-division-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.team-division-card__members {
+  font-size: 0.82rem;
+  color: #9ca3af;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ── Stats Banner ── */
+.team-stats {
+  background: #0d1b4b;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 3rem 5%;
+  margin: 3rem 0;
+  text-align: center;
+  gap: 1rem;
+}
+
+.team-stats__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.team-stats__value {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+}
+
+.team-stats__label {
+  font-size: 0.78rem;
+  color: #93c5fd;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── Culture ── */
+.team-culture {
+  padding: 3rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-culture .team-section-header {
+  text-align: center;
+}
+
+.team-culture .team-section-title {
+  text-align: center;
+}
+
+.team-culture__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.team-culture__card {
+  text-align: center;
+  padding: 1rem;
+}
+
+.team-culture__icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: #eef2ff;
+  border-radius: 12px;
+  margin: 0 auto 1rem;
+}
+
+.team-culture__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0d1b4b;
+  margin: 0 0 0.5rem;
+}
+
+.team-culture__desc {
+  font-size: 0.87rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── CTA ── */
+.team-cta {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  margin: 3rem 5%;
+  padding: 3rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.team-cta__heading {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0d1b4b;
+  margin: 0 0 0.75rem;
+}
+
+.team-cta__sub {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+  max-width: 380px;
+}
+
+.team-cta__actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.team-cta__image {
+  width: 300px;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Actual image inside CTA */
+.team-cta__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .team-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem 5%;
+  }
+  .team-hero__sub { max-width: 100%; }
+  .team-hero__image-wrap { order: -1; }
+  .team-divisions__grid { grid-template-columns: repeat(2, 1fr); }
+  .team-stats { grid-template-columns: repeat(2, 1fr); }
+  .team-culture__grid { grid-template-columns: 1fr; }
+  .team-cta { grid-template-columns: 1fr; }
+  .team-cta__image { display: none; }
+}
+
+@media (max-width: 580px) {
+  .team-hero__heading { font-size: 1.8rem; }
+  .team-divisions__grid { grid-template-columns: 1fr; }
+  .team-stats { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+}
